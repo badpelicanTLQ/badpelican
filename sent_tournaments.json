@@ -28,6 +28,14 @@
       44.5649889,
       6.195795
     ],
+    "mallemort": [
+      43.7314716,
+      5.1802855
+    ],
+    "marignane": [
+      43.4162193,
+      5.2145269
+    ],
     "marseille": [
       43.2963986,
       5.3777888
@@ -70,6 +78,7 @@
     ]
   },
   "sent": [
+    "https://badnet.fr/tournoi/public?eventid=50607",
     "https://badnet.fr/tournoi/public?eventid=50650",
     "https://badnet.fr/tournoi/public?eventid=50823",
     "https://badnet.fr/tournoi/public?eventid=50867",
@@ -77,11 +86,13 @@
     "https://badnet.fr/tournoi/public?eventid=51429",
     "https://badnet.fr/tournoi/public?eventid=51686",
     "https://badnet.fr/tournoi/public?eventid=51732",
+    "https://badnet.fr/tournoi/public?eventid=51827",
     "https://badnet.fr/tournoi/public?eventid=51842",
     "https://badnet.fr/tournoi/public?eventid=52189",
     "https://badnet.fr/tournoi/public?eventid=52247",
     "https://badnet.fr/tournoi/public?eventid=52361",
     "https://badnet.fr/tournoi/public?eventid=52463",
+    "https://badnet.fr/tournoi/public?eventid=52579",
     "https://badnet.fr/tournoi/public?eventid=52653",
     "https://badnet.fr/tournoi/public?eventid=52690",
     "https://badnet.fr/tournoi/public?eventid=52919",
@@ -117,9 +128,12 @@
     "https://badnet.fr/tournoi/public?eventid=54093",
     "https://badnet.fr/tournoi/public?eventid=54105",
     "https://badnet.fr/tournoi/public?eventid=54119",
+    "https://badnet.fr/tournoi/public?eventid=54158",
     "https://badnet.fr/tournoi/public?eventid=54169",
     "https://badnet.fr/tournoi/public?eventid=54173",
+    "https://badnet.fr/tournoi/public?eventid=54185",
     "https://badnet.fr/tournoi/public?eventid=54205",
+    "https://badnet.fr/tournoi/public?eventid=54244",
     "https://badnet.fr/tournoi/public?eventid=54255"
   ]
 }
