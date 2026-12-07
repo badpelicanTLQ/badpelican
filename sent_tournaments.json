@@ -72,6 +72,10 @@
       43.7694101,
       3.8644554
     ],
+    "sausset les pins": [
+      43.332048,
+      5.1094441
+    ],
     "serignan": [
       43.2830736,
       3.2798682
@@ -143,6 +147,7 @@
     "https://badnet.fr/tournoi/public?eventid=54205",
     "https://badnet.fr/tournoi/public?eventid=54244",
     "https://badnet.fr/tournoi/public?eventid=54255",
-    "https://badnet.fr/tournoi/public?eventid=54416"
+    "https://badnet.fr/tournoi/public?eventid=54416",
+    "https://badnet.fr/tournoi/public?eventid=54478"
   ]
 }
