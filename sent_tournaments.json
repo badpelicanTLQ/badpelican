@@ -84,6 +84,10 @@
       43.2830736,
       3.2798682
     ],
+    "trets": [
+      43.4469081,
+      5.6851425
+    ],
     "vitrolles": [
       44.4347105,
       5.9496043
@@ -149,6 +153,8 @@
     "https://badnet.fr/tournoi/public?eventid=54255",
     "https://badnet.fr/tournoi/public?eventid=54416",
     "https://badnet.fr/tournoi/public?eventid=54478",
-    "https://badnet.fr/tournoi/public?eventid=54563"
+    "https://badnet.fr/tournoi/public?eventid=54563",
+    "https://badnet.fr/tournoi/public?eventid=54566",
+    "https://badnet.fr/tournoi/public?eventid=54610"
   ]
 }
